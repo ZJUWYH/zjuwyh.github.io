@@ -14,8 +14,9 @@ LLM Safety Alignment & Trust -->
 
 ## Selected Publications ([Full List](https://scholar.google.com/citations?user=eJgbw-oAAAAJ&hl=en))
 
-- [MAGE: Safeguarding LLM Agents against Long-Horizon Threats via Shadow Memory](https://arxiv.org/pdf/2605.03228) \
-  **Yuhui Wang**, Tanqiu Jiang, Jiacheng Liang, Charles Fleming, Ting Wang
+- [Safeguarding LLM Agents against Long-Horizon Threats via Shadow Memory](https://arxiv.org/pdf/2605.03228) \
+  **Yuhui Wang**, Tanqiu Jiang, Jiacheng Liang, Charles Fleming, Ting Wang  
+  *ACM Conference on Computer and Communications Security (CCS), 2026*
 
 - [Reasoning or Retrieval? A Study of Answer Attribution on Large Reasoning Models](https://openreview.net/pdf?id=DfxkLdy2Cd) \
   **Yuhui Wang**, Changjiang Li, Guangke Chen, Jiacheng Liang, Ting Wang  
