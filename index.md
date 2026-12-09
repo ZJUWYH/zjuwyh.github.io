@@ -52,3 +52,10 @@ LLM Safety Alignment & Trust -->
 <!-- {% include_relative _includes/publications.md %} -->
 
 {% include_relative _includes/services.md %}
+
+## Experience
+
+- *May 2026 – Present*  
+  **Microsoft Research Intern**, Deep Learning Group  
+  Redmond, WA  
+  Advisors: Xiaodong Liu, Michael Xu, Xinye Tang, Jay Stokes
